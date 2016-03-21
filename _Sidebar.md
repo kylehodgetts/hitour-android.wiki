@@ -7,6 +7,7 @@
 * Class Diagram
 * Database Model Diagram
 * Libraries
+* Testing
 * Accessibility Support
 * Localization Support
 
