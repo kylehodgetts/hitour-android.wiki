@@ -20,7 +20,7 @@ The library that creates circular ImageViews. In the hiTour app a circular image
 
 *The Android Support Library package is a set of code libraries that provide backward-compatible versions of Android framework APIs as well as features that are only available through the library APIs. Each Support Library is backward-compatible to a specific Android API level. This design means that your applications can use the libraries' features and still be compatible with devices running Android 1.6 (API level 4) and up.*
 
-Used to create the Material Design UI components.
+Used to provide the Material Design UI components.
 
 ### ExoMedia
 
