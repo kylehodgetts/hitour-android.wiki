@@ -26,6 +26,6 @@ Used to create the Material Design UI components.
 
 A Utility class that wraps the ExoPlayer in to a standardized View and API much like the built in Android VideoView and MediaPlayer that was used to improve the video playback.
 
-### Unit
+### JUnit
 
 JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks. We wrote more about testing in the Testing section.
