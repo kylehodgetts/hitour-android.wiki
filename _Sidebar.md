@@ -7,9 +7,9 @@
 * Class Diagram
 * Database Model Diagram
 * Libraries
-* Testing
 * Accessibility Support
-* Localization Support
+* Localisation Support
+* Testing
 
 **Design Solutions**
 * Material Design
