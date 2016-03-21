@@ -9,4 +9,4 @@ Ana Jalba <br>
 Dominik Kulon - Mobile Development Manager <br>
 Benjamin Temple <br>
 
-![Team Organisation](https://www.dropbox.com/s/bxejnhf39v00bl3/team.png?raw=1)
+![Team Organisation](http://i.imgur.com/2hJVRUy.png)
