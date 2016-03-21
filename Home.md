@@ -5,5 +5,10 @@ The software is published under the:<br /> <a href="http://www.gnu.org/licenses/
 Version 3, 29 June 2007<br />
 Copyright © 2007 Free Software Foundation<br />
 
+## hiTour
+- [Content Management System](https://github.com/KyleHodgetts/project-run-cms)
+- [Android application](https://github.com/KyleHodgetts/project-run-android)
+- [iOS application](https://github.com/KyleHodgetts/project-run-ios)
 
+![hiTour Android app logo](https://www.dropbox.com/s/ns20ripqz7r2cv4/5th-test-android.png?raw=1)
 ![King's College London logo](https://upload.wikimedia.org/wikipedia/commons/1/18/King’s_College_London_logo.png)
