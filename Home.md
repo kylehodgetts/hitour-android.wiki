@@ -1,3 +1,11 @@
 # Welcome to the hiTour Android app wiki!
 
 First wiki in my life test.
+
+The app has been designed and developed as a second year project at King's College London for Royal Brompton Hospital in London to allow doctors deliver a high quality tour around the hospital for their medical students. However, the project requirement was to build a modular and extensible system that could work with any organisation.<br /><br />
+The software is published under the:<br /> <a href="http://www.gnu.org/licenses/gpl-3.0.en.html">GNU GENERAL PUBLIC LICENSE</a><br />
+Version 3, 29 June 2007<br />
+Copyright © 2007 Free Software Foundation<br />
+
+
+![King's College London logo](https://upload.wikimedia.org/wikipedia/commons/1/18/King’s_College_London_logo.png)
