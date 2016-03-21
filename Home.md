@@ -10,5 +10,5 @@ Copyright © 2007 Free Software Foundation<br />
 - [Android application](https://github.com/KyleHodgetts/project-run-android)
 - [iOS application](https://github.com/KyleHodgetts/project-run-ios)
 
-![hiTour Android app logo](https://raw.githubusercontent.com/dkulon/hitour-images/master/general/androidIcon204.png)
+![hiTour Android app logo](https://www.dropbox.com/s/ns20ripqz7r2cv4/5th-test-android.png?raw=1)
 ![King's College London logo](https://upload.wikimedia.org/wikipedia/commons/1/18/King’s_College_London_logo.png)
