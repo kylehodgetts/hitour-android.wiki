@@ -16,6 +16,6 @@
 * Tablet Layout
 
 **hiTour Repositories**
-* Content Management System
-* Android application
-* iOS application
+* [Content Management System](https://github.com/KyleHodgetts/project-run-cms)
+* [Android application](https://github.com/KyleHodgetts/project-run-android)
+* [iOS application](https://github.com/KyleHodgetts/project-run-ios)
