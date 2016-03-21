@@ -10,3 +10,4 @@ Dominik Kulon - Mobile Development Manager <br>
 Benjamin Temple <br>
 
 ![Team Organisation](http://i.imgur.com/2hJVRUy.png)
+
