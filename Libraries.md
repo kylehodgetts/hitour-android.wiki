@@ -28,4 +28,4 @@ A Utility class that wraps the ExoPlayer in to a standardized View and API much 
 
 ### JUnit
 
-JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks. We wrote more about testing in the Testing section.
+JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks
