@@ -7,7 +7,7 @@
 * Class Diagram
 * Database Model Diagram
 * [Libraries](https://github.com/KyleHodgetts/project-run-android/wiki/Libraries)
-* Accessibility Support
+* [Accessibility Support](https://github.com/KyleHodgetts/project-run-android/wiki/Accessibility-Support)
 * Localisation Support
 * Testing
 
