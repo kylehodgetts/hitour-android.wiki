@@ -1,0 +1,3 @@
+# Accessibility Support
+
+Our team decided to make the hiTour app more accessible for users with visual, physical or age-related limitations. We have made sure that the app conforms to requirements of the [Accessibility Developer Checklist](http://developer.android.com/guide/topics/ui/accessibility/checklist.html). All relevant UI components contain content description or hints and the text size can be easily readjusted without having a negative effect on the content structure. 
