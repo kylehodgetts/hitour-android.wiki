@@ -29,3 +29,6 @@ A Utility class that wraps the ExoPlayer in to a standardized View and API much 
 ### JUnit
 
 JUnit is a simple framework to write repeatable tests. It is an instance of the xUnit architecture for unit testing frameworks
+
+### CircleCi
+[CircleCi](https://circleci.com/) is a continuous integration platform which was put in place to prevent code being merged into production when tests are currently failing on the branch. Configured through a `circle.yml` file, which specifies the course of action CircleCi should take upon tests passing, we were able to seamlessly perform all migrations and updates automatically along with pushing the new feature into master.
