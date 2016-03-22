@@ -8,4 +8,4 @@ The hiTour Android app makes use of a local SQLite database to store relevant da
 
 # Android Database Diagram
 
-![Android Database Diagram](http://i.imgur.com/j8RFBEu.png)
+![Android Database Diagram](http://i.imgur.com/VufqEFB.png)
