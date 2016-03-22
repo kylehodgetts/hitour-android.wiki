@@ -6,7 +6,7 @@
 **Architecture**
 * Class Diagram
 * Database Model Diagram
-* Libraries
+* [Libraries](https://github.com/KyleHodgetts/project-run-android/wiki/Libraries)
 * Accessibility Support
 * Localisation Support
 * Testing
