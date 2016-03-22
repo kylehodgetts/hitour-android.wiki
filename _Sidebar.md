@@ -9,7 +9,6 @@
 * [Libraries](https://github.com/KyleHodgetts/project-run-android/wiki/Libraries)
 * [Accessibility Support](https://github.com/KyleHodgetts/project-run-android/wiki/Accessibility-Support)
 * [Localisation Support](https://github.com/KyleHodgetts/project-run-android/wiki/Localisation-Support)
-* Testing
 
 **Design Solutions**
 * Material Design
