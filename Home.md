@@ -5,6 +5,9 @@ The software is published under the:<br /> <a href="http://www.gnu.org/licenses/
 Version 3, 29 June 2007<br />
 Copyright © 2007 Free Software Foundation<br />
 
+## Application Demonstration Video
+[![Screen Cast Demo](http://img.youtube.com/vi/W2CoXSr3UuM/0.jpg)](http://www.youtube.com/watch?v=W2CoXSr3UuM "Screen Cast Demo")
+
 ## hiTour
 - [Content Management System](https://github.com/KyleHodgetts/project-run-cms)
 - [Android application](https://github.com/KyleHodgetts/project-run-android)
