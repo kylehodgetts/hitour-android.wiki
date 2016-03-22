@@ -1,13 +1,25 @@
 # Team Stranders
 
-Charlie Baker <br>
-Adam Chlupacek <br>
-Phileas Hocquard <br>
-Kyle Hodgetts - Project & Web Development Manager <br>
-Tahmidul Islam <br>
-Ana Jalba <br>
-Dominik Kulon - Mobile Development Manager <br>
-Benjamin Temple <br>
-
 ![Team Organisation](http://i.imgur.com/2hJVRUy.png)
 
+**Project Leader** - Kyle Hodgetts
+
+**Client Liason** - Ana Jalba
+
+### Web Team
+Kyle Hodgetts - **Lead Web Developer**
+
+Tahmidul Islam
+
+Phileas Hoquard
+
+Ana Jalba
+
+###Mobile Team
+Dominik Kulon - **Lead Mobile Developer**
+
+Charlie Baker
+
+Adam Chlupacek
+
+Benjamin Temple
