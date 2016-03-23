@@ -1,9 +1,9 @@
 **General**
 * [Home](https://github.com/KyleHodgetts/project-run-android/wiki)
 * [Team Organisation](https://github.com/KyleHodgetts/project-run-android/wiki/Team-Organisation)
-* [Architecture Diagram](https://github.com/KyleHodgetts/project-run-android/wiki/Architecture-Diagram)
 
 **Architecture**
+* [Architecture Diagram](https://github.com/KyleHodgetts/project-run-android/wiki/Architecture-Diagram)
 * Class Diagram
 * [Database Model Diagram](https://github.com/KyleHodgetts/project-run-android/wiki/Database-Model-Diagram)
 * [Libraries](https://github.com/KyleHodgetts/project-run-android/wiki/Libraries)
