@@ -1,3 +1,3 @@
 # Class Diagram
 
-![Class Diagram](http://i.imgur.com/m6UJv1b.jpg)
+![Class Diagram](http://i.imgur.com/LuHjj5R.jpg)
