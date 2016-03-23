@@ -11,7 +11,7 @@
 * [Localisation Support](https://github.com/KyleHodgetts/project-run-android/wiki/Localisation-Support)
 
 **Design Solutions**
-* Material Design
+* [Material Design](https://github.com/KyleHodgetts/hitour-android/wiki/Material-Design)
 * Phone Layout
 * Tablet Layout
 
