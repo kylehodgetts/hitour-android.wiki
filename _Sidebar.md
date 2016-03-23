@@ -4,7 +4,7 @@
 
 **Architecture**
 * [Architecture Diagram](https://github.com/KyleHodgetts/project-run-android/wiki/Architecture-Diagram)
-* Class Diagram
+* [Class Diagram](https://github.com/KyleHodgetts/hitour-android/wiki/Class-Diagram)
 * [Database Model Diagram](https://github.com/KyleHodgetts/project-run-android/wiki/Database-Model-Diagram)
 * [Libraries](https://github.com/KyleHodgetts/project-run-android/wiki/Libraries)
 * [Accessibility Support](https://github.com/KyleHodgetts/project-run-android/wiki/Accessibility-Support)
