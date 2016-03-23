@@ -1,4 +1,4 @@
-# Welcome to the hiTour Android app wiki!
+# Welcome to the hiTour Android app!
 
 The app has been designed and developed as a second year project at King's College London for Royal Brompton Hospital in London to allow doctors deliver high quality tours around the hospital for their medical students. However, the project requirement was to build a modular and extensible system that could work with any organisation. We successfully achieved that and our product can be used by museums, art galleries, and other instutitions that organise tours or exhibitions.<br />
 
