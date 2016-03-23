@@ -12,7 +12,7 @@ The Android hiTour app incorporates [Material Design](https://www.google.com/des
 
 ### Fab Button
 
-*Floating action button* is a circular button that is clearly visible and navigates to the most important view outside Main Activity. The fab button navigates to a QR code scanner.
+Floating action button is a circular button that is clearly visible and navigates to the most important view outside Main Activity. The fab button navigates to a QR code scanner.
 
 ![fab](http://i.imgur.com/xhhS9dk.png)
 
