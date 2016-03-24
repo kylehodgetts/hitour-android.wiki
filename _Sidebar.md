@@ -12,7 +12,7 @@
 
 **Design Solutions**
 * [Material Design](https://github.com/KyleHodgetts/hitour-android/wiki/Material-Design)
-* Phone Layout
+* [Phone Layout](https://github.com/KyleHodgetts/hitour-android/wiki/Phone-Layout)
 * Tablet Layout
 
 **hiTour Repositories**
