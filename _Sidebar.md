@@ -13,7 +13,7 @@
 **Design Solutions**
 * [Material Design](https://github.com/KyleHodgetts/hitour-android/wiki/Material-Design)
 * [Phone Layout](https://github.com/KyleHodgetts/hitour-android/wiki/Phone-Layout)
-* Tablet Layout
+* [Tablet Layout](https://github.com/KyleHodgetts/hitour-android/wiki/Tablet-Layout)
 
 **hiTour Repositories**
 * [Content Management System](https://github.com/KyleHodgetts/project-run-cms)
