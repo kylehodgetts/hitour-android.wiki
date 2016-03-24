@@ -2,7 +2,7 @@
 
 #### Feed View
 
-The main activity composed of cards that navigate to more detailed information. Each card shows the title, description and image of a point. The point will stay locked until it has been successfully scanned.
+Feed View is the main activity composed of cards that navigate to more detailed information. Each card shows the title, description and image of a point. The point will stay locked until it has been successfully scanned.
 
 ![feed view](http://i.imgur.com/WOgC0m8.png)
 
