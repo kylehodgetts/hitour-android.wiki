@@ -1,6 +1,7 @@
 **General**
 * [Home](https://github.com/KyleHodgetts/project-run-android/wiki)
 * [Team Organisation](https://github.com/KyleHodgetts/project-run-android/wiki/Team-Organisation)
+* [Installation](https://github.com/KyleHodgetts/hitour-android/wiki/Installation)
 
 **Architecture**
 * [Architecture Diagram](https://github.com/KyleHodgetts/project-run-android/wiki/Architecture-Diagram)
