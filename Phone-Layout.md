@@ -11,6 +11,9 @@ The main activity composed of cards that navigate to more detailed information. 
 The details view displays the title, description and image of the point followed by all the content data associated with the point. Each piece of content data has a title, description and either a video, image or just text. The content data items are presented in the order specified on the content management system. Users can easily scroll down to view more content data items.
 
 ![details view one](http://i.imgur.com/DWCGWWs.png)
+
+The details view contains a collapsing toolbar.
+
 ![details view two](http://i.imgur.com/COPCnQH.png)
 
 #### Scanner View
